@@ -1,5 +1,11 @@
 # Fintech-cb-pipeline
 
+우리 프로젝트의 모든 지식과 기록을 담는 중앙 지식 베이스입니다.
+
+- **회의록, 데일리 스크럼, 피드백:** [➡️ GitHub Discussions](https://github.com/kje0316/fintech-cb-pipeline/discussions)
+- **할 일 (Task) 관리:** [➡️ GitHub Issues](https://github.com/kje0316/fintech-cb-pipeline/issues)
+- **진행 현황 (Kanban):** [➡️ GitHub Projects](https://github.com/kje0316/fintech-cb-pipeline/projects)
+
 ## 1. 📌 프로젝트 기획 및 목표 
 - [[프로젝트 비전 및 최종 목표]]
 - [[핵심 아이디어 및 MVP 범위]]
